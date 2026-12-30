@@ -1,0 +1,12 @@
+# Repository files that should not be published on the website
+.git
+.github
+.gitignore
+.assetsignore
+.wrangler
+node_modules
+package.json
+package-lock.json
+wrangler.jsonc
+README.md
+CNAME
