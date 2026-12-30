@@ -1,6 +1,6 @@
 # Security headers for www.secaud.com (HSTS is set in Cloudflare under SSL/TLS)
 /*
-  Content-Security-Policy: default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'none'; img-src 'self'; style-src 'sha256-rOKmQNFEP1Y6EEw8BI1IEkb3UutwXCLA+l5j/Lt+xM0='; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
   X-Frame-Options: DENY
   X-Content-Type-Options: nosniff
   Referrer-Policy: no-referrer
